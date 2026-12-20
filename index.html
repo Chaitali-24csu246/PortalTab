@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  />
+  <title>Cloudhop · PortalTab</title>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <div id="sky"></div>
+    <div id="other"></div>
+    <canvas
+      id="world"
+      aria-label="Flick the character or drag from it and release to launch"
+    ></canvas>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 50 40" width="45">
+          <path
+            d="M4 24Q-2 17 12 17C8 7 20 1 25 13C35 1 44 13 39 19Q53 19 44 27Q25 32 4 24Z"
+            fill="#fff5d7"
+            stroke="#49382b"
+            stroke-width="2"
+          />
+          <path
+            d="M8 31q13 6 28 1M16 36l10 1"
+            fill="none"
+            stroke="#49382b"
+            stroke-width="2"
+          />
+          <circle cx="20" cy="19" r="2" />
+          <circle cx="30" cy="19" r="2" />
+          <path d="M23 22q2 3 4 0" fill="none" stroke="#49382b" />
+        </svg>
+        <div><strong>Cloudhop</strong><small id="identity"></small></div>
+      </div>
+      <div class="connection">
+        <span id="status" role="status">Looking for a friend…</span
+        ><button id="open">Open second window ↗</button>
+      </div>
+    </header>
+    <div id="cue"></div>
+    <div id="notice" role="status"></div>
+    <nav>
+      <button id="pick" aria-label="Choose character, ball and scenery">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1Z M12 6v14" /></svg
+        >Storybook
+      </button>
+      <button id="reset" aria-label="Reset and spawn here">
+        <svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6" /></svg
+        >Reset
+      </button>
+      <button id="sound" aria-label="Sound" title="Sound">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9h4l6-5v16l-6-5H3Z" />
+          <path id="waves" d="M17 9l5 6m0-6-5 6" />
+        </svg>
+      </button>
+      <button id="help" aria-label="How to play and settings">?</button>
+    </nav>
+    <dialog id="book">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2>Pick a traveller</h2>
+      <div id="friends" class="grid"></div>
+      <h3>Or roll a ball</h3>
+      <div id="balls" class="grid"></div>
+      <h3>Scenery in this window</h3>
+      <div id="places" class="grid"></div>
+      <button class="done">Back to the sky</button>
+    </dialog>
+    <dialog id="guide">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2>How to hop</h2>
+      <p>
+        Grab the traveller and flick, or hold a drag to aim along the dots.
+        Release to fly. Tap Reset to bring it here.
+      </p>
+      <p>
+        Open the same link in two windows of one browser profile. Tile them side
+        by side, or stack them. Use equal zoom and keep both visible. Aim for
+        the sparkling edge where the windows meet.
+      </p>
+      <p>
+        On a phone, try the two-world preview. It uses one screen. Sound needs a
+        tap in each window.
+      </p>
+      <label
+        ><input id="preview" type="checkbox" /> Two-world preview (solo)</label
+      >
+      <label><input id="quiet" type="checkbox" /> Reduce motion effects</label>
+      <label><input id="debug" type="checkbox" /> Show physics details</label>
+      <button class="done">Got it</button>
+    </dialog>
+    <pre hidden id="details"></pre>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

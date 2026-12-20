@@ -1,4 +1,5 @@
 # Cloudhop · PortalTab
+DEPLOYED: https://chaitali-24csu246.github.io/PortalTab/
 
 A two-window physics sandbox for Script Wars 2026, Task 03. Flick Pip, Clover, Fig or a painted ball from one illustrated landscape into another.
 
